@@ -1,2 +1,2 @@
 test
-- [TestPage]()
+- [TestPage](Pages-TestPage)
